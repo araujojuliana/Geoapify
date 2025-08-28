@@ -1,0 +1,240 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.818665,
+          33.44262209958943
+        ]
+      },
+      "properties": {
+        "name": "Starkville Academy",
+        "street": "Academy Road",
+        "housenumber": null,
+        "postcode": "39759",
+        "city": "Starkville",
+        "state": "Mississippi",
+        "country": "United States",
+        "place_id": "514f58e201653456c0599a1c49d7a7b84040f00103f9015613561500000000920312537461726b76696c6c652041636164656d79",
+        "datasource": {
+          "ele": 101,
+          "name": "Starkville Academy",
+          "osm_id": 357962582,
+          "amenity": "school",
+          "osm_type": "n",
+          "wikidata": "Q44076933"
+        },
+        "website": null,
+        "phone": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.82088729999998,
+          33.45095529958953
+        ]
+      },
+      "properties": {
+        "name": "Starkville High School",
+        "street": "Yellow Jacket Drive",
+        "housenumber": null,
+        "postcode": "39759",
+        "city": "Starkville",
+        "state": "Mississippi",
+        "country": "United States",
+        "place_id": "51e8cce26a893456c059f3d83be7b8b94040f00103f9019d7f561500000000920316537461726b76696c6c652048696768205363686f6f6c",
+        "datasource": {
+          "ele": 104,
+          "name": "Starkville High School",
+          "osm_id": 357990301,
+          "amenity": "school",
+          "osm_type": "n",
+          "wikidata": "Q7602035",
+          "wikipedia": "en:Starkville High School"
+        },
+        "website": null,
+        "phone": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.83033209999999,
+          33.431788999589315
+        ]
+      },
+      "properties": {
+        "name": "Beat 1 School",
+        "street": "Louisville Street",
+        "housenumber": null,
+        "postcode": "39759",
+        "city": "Starkville",
+        "state": "Mississippi",
+        "country": "United States",
+        "place_id": "516a943f29243556c0591c01a8dc44b74040f00103f901ac7e55150000000092030d426561742031205363686f6f6c",
+        "datasource": {
+          "ele": 101,
+          "name": "Beat 1 School",
+          "osm_id": 357924524,
+          "amenity": "school",
+          "osm_type": "n"
+        },
+        "website": null,
+        "phone": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.8194983,
+          33.46651069958973
+        ]
+      },
+      "properties": {
+        "name": "Henderson High School",
+        "street": "Pilcher Street",
+        "housenumber": null,
+        "postcode": "39759",
+        "city": "Starkville",
+        "state": "Mississippi",
+        "country": "United States",
+        "place_id": "512b68ffa8723456c0596afc629fb6bb4040f00103f901f3a055150000000092031548656e646572736f6e2048696768205363686f6f6c",
+        "datasource": {
+          "ele": 109,
+          "name": "Henderson High School",
+          "osm_id": 357933299,
+          "amenity": "school",
+          "osm_type": "n"
+        },
+        "website": null,
+        "phone": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.82033169999998,
+          33.468177399589756
+        ]
+      },
+      "properties": {
+        "name": "Henderson School",
+        "street": "Pilcher Street",
+        "housenumber": null,
+        "postcode": "39759",
+        "city": "Starkville",
+        "state": "Mississippi",
+        "country": "United States",
+        "place_id": "51cfd78750803456c0596ffbad3cedbb4040f00103f901f6a055150000000092031048656e646572736f6e205363686f6f6c",
+        "datasource": {
+          "ele": 111,
+          "name": "Henderson School",
+          "osm_id": 357933302,
+          "amenity": "school",
+          "osm_type": "n"
+        },
+        "website": null,
+        "phone": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.8242208,
+          33.46067749958966
+        ]
+      },
+      "properties": {
+        "name": "Armstrong Middle School",
+        "street": "McKee Avenue",
+        "housenumber": null,
+        "postcode": "39759",
+        "city": "Starkville",
+        "state": "Mississippi",
+        "country": "United States",
+        "place_id": "51b62b9908c03456c059cd5ef57af7ba4040f00103f901be1156150000000092031741726d7374726f6e67204d6964646c65205363686f6f6c",
+        "datasource": {
+          "ele": 106,
+          "name": "Armstrong Middle School",
+          "osm_id": 357962174,
+          "amenity": "school",
+          "osm_type": "n"
+        },
+        "website": null,
+        "phone": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.8125536,
+          33.46012179958965
+        ]
+      },
+      "properties": {
+        "name": "Overstreet Elementary School",
+        "street": "Green Street",
+        "housenumber": null,
+        "postcode": "39759",
+        "city": "Starkville",
+        "state": "Mississippi",
+        "country": "United States",
+        "place_id": "51d08fd0e0003456c05905b56845e5ba4040f00103f901a09c56150000000092031c4f76657273747265657420456c656d656e74617279205363686f6f6c",
+        "datasource": {
+          "ele": 111,
+          "name": "Overstreet Elementary School",
+          "osm_id": 357997728,
+          "amenity": "school",
+          "osm_type": "n"
+        },
+        "website": null,
+        "phone": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.8117203,
+          33.475399399589854
+        ]
+      },
+      "properties": {
+        "name": "Sudduth Elementary School",
+        "street": "Greenfield Street",
+        "housenumber": null,
+        "postcode": "39760",
+        "city": "Starkville",
+        "state": "Mississippi",
+        "country": "United States",
+        "place_id": "51f57fb339f33356c05963e334e3d9bc4040f00103f901c79c5615000000009203195375646475746820456c656d656e74617279205363686f6f6c",
+        "datasource": {
+          "ele": 102,
+          "name": "Sudduth Elementary School",
+          "osm_id": 357997767,
+          "amenity": "school",
+          "osm_type": "n"
+        },
+        "website": null,
+        "phone": null
+      }
+    }
+  ]
+}
